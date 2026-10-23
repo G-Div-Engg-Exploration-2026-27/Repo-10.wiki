@@ -1,4 +1,4 @@
-Welcome to the Repo-10 wiki!
+###Welcome to the Repo-10 wiki!
 
 # Information regarding Battle Bots (Combat Robots)
 
@@ -72,6 +72,9 @@ Sources: [[Combat robot radio systems - Run Amok](https://runamok.tech/RunAmok/r
 
 Most battle bots use a **differential (tank) drive**: a left wheel set and a right wheel set, each driven independently. The arena floor is the x-y plane, and the robot's pose is (x, y, θ).
 
+<img width="780" height="386" alt="image" src="https://github.com/user-attachments/assets/ac4d69c7-25e3-4601-be43-82e8e5aa91c1" />
+
+
 - **Forward / reverse**: both sides at the same speed.
 - **Pivot turn**: sides run in opposite directions, so the robot spins about its centre.
 - **Arc turn**: one side faster than the other.
@@ -93,6 +96,8 @@ Sources: [[Robot combat - locomotion (Wikipedia)](https://en.wikipedia.org/wiki/
 - **Weapons**: spinning weapons store large energy (E = ½ I ω²), so test only in a safe enclosure. Never run a weapon with people nearby.
 - **Design lesson from builders**: your machine will not be the same shape after combat, so design for damage and repair, and protect the wiring and the switch.
 - Always read the **rulebook of the specific event** (weight, voltage, weapon, safety) before finalising the design.
+
+<img width="732" height="368" alt="image" src="https://github.com/user-attachments/assets/69971295-e38d-41d4-8465-9198db48a694" />
 
 Sources: [[Robot combat (Wikipedia)](https://en.wikipedia.org/wiki/Robot_combat)](https://en.wikipedia.org/wiki/Robot_combat), [[STEM.org.uk guide](https://stem.org.uk/system/files/elibrary-resources/2019/07/How%20to%20build%20a%20combat%20robot%20V1.2.pdf)](https://stem.org.uk/system/files/elibrary-resources/2019/07/How%20to%20build%20a%20combat%20robot%20V1.2.pdf), [[Run Amok radio guide](https://runamok.tech/RunAmok/radio_func.html)](https://runamok.tech/RunAmok/radio_func.html)
 
