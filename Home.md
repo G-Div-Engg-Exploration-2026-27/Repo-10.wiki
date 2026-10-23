@@ -1,7 +1,7 @@
 Welcome to the Repo-10 wiki!
 
 <html>
-<body>![alt](url)
+<body>
 <h1>Information regarding Battle Bots (Combat Robots)</h1>
 
 A battle bot (combat robot) is a remote-controlled, armed and armoured machine that fights another robot inside a protected arena. A robot loses when it is immobilised, whether from damage, from being pushed where it cannot drive, or from being removed from the arena. If neither robot is disabled before the time limit, judges decide the winner. Source: [https://en.wikipedia.org/wiki/Robot_combat](https://en.wikipedia.org/wiki/Robot_combat)
